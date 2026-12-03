@@ -1,0 +1,22 @@
+# Owner setup notes stay local
+/information.md
+
+# Python environments, caches and reports
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.nbc
+*.nbi
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.log
